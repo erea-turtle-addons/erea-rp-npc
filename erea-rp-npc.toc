@@ -1,0 +1,17 @@
+## Interface: 11200
+## Title: E'rea RP NPC
+## Notes: NPC puppet addon - executes commands from RP Master silently
+## Author: Erea
+## Version: 1.2.1
+## DefaultState: enabled
+## RequiredDeps: erea-rp-player
+
+# Version (generated during build)
+version.lua
+
+# Services
+services\script-executor.lua
+services\event-handler.lua
+
+# Main Entry
+rp-npc.lua
